@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="bar">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Für Hanna</title>
+<meta name="description" content="A Briaferl, a paar Buidl und oa Frog fia d'Hanna.">
+<script>document.documentElement.classList.add('js');</script>
+<link rel="preconnect" href="https://api.fontshare.com">
+<link href="https://api.fontshare.com/v2/css?f[]=chillax@500,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="bar">
+  <span class="wordmark">Für Hanna</span>
+  <nav class="bar-nav" aria-label="Schritt">
+    <button class="link-btn" type="button" data-back hidden>Zruck</button>
+    <span class="step" aria-live="polite"><span data-step>1</span> vo 5</span>
+  </nav>
+</header>
+
+<main class="stage">
+
+  <!-- 1 · Kuvert -->
+  <section class="scene scene--envelope" id="kuvert" aria-labelledby="t-kuvert">
+    <div class="envelope-wrap">
+      <button class="envelope" type="button" data-open aria-label="loveletter afmocha">
+        <span class="env-back" aria-hidden="true"><i></i></span>
+        <span class="env-card" aria-hidden="true"><i></i></span>
+        <span class="env-pocket" aria-hidden="true"><i></i></span>
+        <span class="env-flap" aria-hidden="true"><i></i></span>
+        <svg class="env-seal" viewBox="0 0 28 26" aria-hidden="true"><path d="M14 25C14 25 1 17 1 8.5 1 4 4.5 1 8 1c2.6 0 4.8 1.5 6 3.6C15.2 2.5 17.4 1 20 1c3.5 0 7 3 7 7.5C27 17 14 25 14 25z"/></svg>
+      </button>
+    </div>
+    <div class="envelope-text">
+      <h1 id="t-kuvert" data-in>Hanna, des is fia di.</h1>
+      <p class="lead" data-in style="--i:1">I hob dir wos gmacht.</p>
+      <button class="btn btn--primary" type="button" data-open data-in style="--i:2">Brief afmocha</button>
+    </div>
+  </section>
+
+  <!-- 2 · Briaf -->
+  <section class="scene scene--letter" id="briaf" aria-labelledby="t-briaf">
+    <article class="letter torn" data-torn="top bottom">
+      <div class="letter-body">
+        <h2 id="t-briaf" class="letter-greeting" data-in>Hi Baby,</h2>
+        <p data-in style="--i:1">du beschwersd de imma das i zvei am ipad bin, und i gib da recht manchmoi is des a weng zvei. Oba i woid da zoing das i a wos fir di mocha kann.</p>
+        <p data-in style="--i:2">I vosteh imma na ned wi du des mid OLLE Katzn so guad kannst. Und i find des voi attraktiv das de jede Katz so mog.</p>
+        <p data-in style="--i:3">Kennst du des feeling wenn du afdnocht afkimmst und voi miad bisd und moinsd du mursd iaz afsteh und dann schausd afn Handy und segst so 3 uhr morgens und du kannsd weida Penna? so an scheena feeling hane wenne merk das i mit dir sei kann.</p>
+        <p data-in style="--i:4">Pookie i lieb de du bisd wi a atomkern fir me wenne a atom wad.</p>
+        <p class="letter-sign" data-in style="--i:5">I love you 3000.</p>
+      </div>
+    </article>
+    <div class="scene-foot" data-in style="--i:6">
+      <button class="btn btn--primary" type="button" data-next>baidl anzeign</button>
+    </div>
+  </section>
+
+  <!-- 3 · Buidl -->
+  <section class="scene scene--photos" id="buidl" aria-labelledby="t-buidl">
+    <div class="photos-grid">
+      <div class="photos-text">
+        <h2 id="t-buidl" data-in>Deine scheena baidl</h2>
+        <p class="lead" data-in style="--i:1">afd seitn scrollen, draf drucka</p>
+        <div class="actions" data-in style="--i:2">
+          <button class="btn" type="button" data-shuffle>nächsts bild</button>
+          <button class="btn btn--primary" type="button" data-next>Weida</button>
+        </div>
+      </div>
+      <div class="stack" data-stack data-in style="--i:1">
+        <figure class="photo" data-photo>
+          <div class="photo-img torn" data-torn="bottom"><img src="fotky/05.jpg" alt="Hanna" width="900" height="1600" loading="lazy"></div>
+        </figure>
+        <figure class="photo" data-photo>
+          <div class="photo-img torn" data-torn="bottom"><img src="fotky/04.jpg" alt="Hanna" width="900" height="1600" loading="lazy"></div>
+        </figure>
+        <figure class="photo" data-photo>
+          <div class="photo-img torn" data-torn="bottom"><img src="fotky/02.jpg" alt="Hanna" width="896" height="1199" loading="lazy"></div>
+        </figure>
+        <figure class="photo" data-photo>
+          <div class="photo-img torn" data-torn="bottom"><img src="fotky/01.jpg" alt="Hanna" width="896" height="1199" loading="lazy"></div>
+        </figure>
+        <figure class="photo" data-photo>
+          <div class="photo-img torn" data-torn="bottom"><img src="fotky/03.jpg" alt="Hanna" width="1200" height="1600" loading="lazy"></div>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4 · Gründ -->
+  <section class="scene scene--reasons" id="gruend" aria-labelledby="t-gruend">
+    <div class="reasons-wrap">
+      <div class="reasons-head">
+        <h2 id="t-gruend" data-in>Sechs Gründe vo tausnde</h2>
+        <p class="lead" data-in style="--i:1">jede kortn umdra</p>
+      </div>
+      <ul class="reasons" role="list">
+        <li data-in style="--i:2"><button class="flip" type="button" aria-pressed="false"><span class="flip-inner"><span class="flip-face flip-front">1</span><span class="flip-face flip-back">dei Locha is so süßßßßßß</span></span></button></li>
+        <li data-in style="--i:3"><button class="flip" type="button" aria-pressed="false"><span class="flip-inner"><span class="flip-face flip-front">2</span><span class="flip-face flip-back">DEI perfekta umgang mit Katzn</span></span></button></li>
+        <li data-in style="--i:4"><button class="flip" type="button" aria-pressed="false"><span class="flip-inner"><span class="flip-face flip-front">3</span><span class="flip-face flip-back">Dei Blick</span></span></button></li>
+        <li data-in style="--i:5"><button class="flip" type="button" aria-pressed="false"><span class="flip-inner"><span class="flip-face flip-front">4</span><span class="flip-face flip-back">du hoidsd meine vorträge aus</span></span></button></li>
+        <li data-in style="--i:6"><button class="flip" type="button" aria-pressed="false"><span class="flip-inner"><span class="flip-face flip-front">5</span><span class="flip-face flip-back">mit dir is a ganz normale situation glei vei bessa</span></span></button></li>
+        <li data-in style="--i:7"><button class="flip" type="button" aria-pressed="false"><span class="flip-inner"><span class="flip-face flip-front">6</span><span class="flip-face flip-back">weilstas oafach du bisd</span></span></button></li>
+      </ul>
+      <div class="scene-foot scene-foot--start" data-in style="--i:8">
+        <button class="btn btn--primary" type="button" data-next>Oa Sach no</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5 · Frog -->
+  <section class="scene scene--ask" id="frog" aria-labelledby="t-frog">
+    <div class="ask" data-ask>
+      <div class="ask-question">
+        <h2 id="t-frog" data-in>Hanna liebst du mi?</h2>
+        <div class="ask-actions" data-in style="--i:1">
+          <button class="btn btn--primary btn--big" type="button" data-yes>Jo</button>
+          <button class="btn btn--big" type="button" data-no>Na</button>
+        </div>
+      </div>
+      <div class="ask-answer" data-answer hidden>
+        <h2 tabindex="-1">bessa is</h2>
+        <p class="lead">I lieb de a baby</p>
+        <button class="btn" type="button" data-restart>No amoi lesn</button>
+      </div>
+    </div>
+    <div class="hearts" data-hearts aria-hidden="true"></div>
+  </section>
+
+</main>
+
+<dialog class="lightbox" data-lightbox aria-label="baidl">
+  <figure data-lightbox-fig>
+  </figure>
+  <button class="btn lightbox-close" type="button" data-lightbox-close>zumocha</button>
+</dialog>
+
+<script src="app.js"></script>
+</body>
+</html>
